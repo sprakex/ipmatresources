@@ -14,7 +14,7 @@ export function baseOptions(): BaseLayoutProps {
         label: "Discord",
         icon: <RiDiscordFill />,
         text: "Discord",
-        url: "https://discord.com/invite/8rxMheDscb",
+        url: "https://discord.com/invite/d5ENZ6zABg",
       },
       {
         type: "icon",
