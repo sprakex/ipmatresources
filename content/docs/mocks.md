@@ -19,6 +19,7 @@ Free mocks are hard to find. Most sites give you one or two for free and then pu
 | [Career Launcher](https://www.careerlauncher.com/ipm/freezone/) | 2 free mocks (Indore + Rohtak) with detailed analysis | Signup |
 | [Hitbullseye](https://grad.hitbullseye.com/ipmat-mock-test.php) | Free IPMAT mocks based on previous year pattern | Signup |
 | [LPT EdTech](https://lptedtech.com/test-series/ipmat/indore-mock) | 1 free IPMAT Indore mock in test format | Signup |
+| [IPMATway](https://ipmatway.com) | Unlimited full-length mocks (Indore + Rohtak) with a review of every question, no paid plan | Google or email signup |
 
 ---
 
@@ -31,6 +32,7 @@ Free mocks are hard to find. Most sites give you one or two for free and then pu
 | [SelfStudys](https://www.selfstudys.com/mcq/ug/jipmat/mock-test) | 240+ questions across section-wise test sets | Signup |
 | [Toprankers](https://www.toprankers.com/jipmat-mock-test-series) | Free JIPMAT mocks with all-India ranking | Signup |
 | [Hitbullseye](https://grad.hitbullseye.com/jipmat/jipmat-mock-test.php) | Free JIPMAT mock tests with analysis report | Signup |
+| [IPMATway](https://ipmatway.com) | Unlimited full-length JIPMAT mocks with a review of every question, no paid plan | Google or email signup |
 
 ---
 
