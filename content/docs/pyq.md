@@ -12,6 +12,7 @@ Nothing beats practicing with actual past papers. Here are IPMAT question papers
 - [All IPMAT Papers at AfterBoards](https://www.afterboards.in/ipmat-jipmat-free-resources) 2019 to 2025, topic-wise too
 - [IPMAT PYQs on SelfStudys](https://www.selfstudys.com/cat/ipmat-previous-year-paper/online/exam) 2019 to 2025 solved papers
 - [IPMAT Papers at Toprankers](https://www.toprankers.com/ipmat-question-papers) Papers plus topic-wise PDFs
+- [IPMAT Indore Papers at IPMATway](https://ipmatway.com/ipmat/previous-year-papers) 2019 to 2026 with solutions, free, no login
 
 ---
 
