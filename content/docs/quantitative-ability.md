@@ -42,3 +42,4 @@ ___
 - [SolveGini](https://solvegini.com/exams/ipm) step by step IPMAT quant solver, free tier
 - [IPM Gurukul Daily MCQ](https://ipmgurukul.com/daily-mcq-practice) 50 fresh IPMAT-level MCQs daily
 - [Cracku IPMAT Study Room](https://cracku.in/ipmat-study-room) 2500+ quant practice questions free
+- [IPMATway Quant](https://ipmatway.com/learn/quant) 3900+ questions with solutions, many come back with new numbers, plus notes (no login) and short videos

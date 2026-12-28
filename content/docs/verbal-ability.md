@@ -31,6 +31,7 @@ ___
 - [Gradskool RC 111](https://gradskool.in/rc111) 111 RC passages, 444 questions, free
 - [Bodhee Prep 521 RC Passages](https://bodheeprep.com/free-cat-rc-practice-problems) free CAT RC with video/text solutions
 - [Toprankers VA Questions](https://www.toprankers.com/cat-verbal-ability-questions) 200+ free VA questions with PDF download
+- [IPMATway Verbal](https://ipmatway.com/learn/varc) 4400+ questions with solutions, a new RC set daily, plus notes (no login) and short videos
 
 ## Helpful Websites
 - ⭐ [Daily RC's (AfterBoards)](https://www.afterboards.in/dailyRC)
