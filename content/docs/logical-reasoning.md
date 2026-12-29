@@ -25,3 +25,4 @@ ___
 - [Gradskool DILR Practice Tool](https://gradskool.in/gradskool-reasoning-tool) 300+ LR questions across 20 topics, free
 - [Hitbullseye LR Sample Papers](https://grad.hitbullseye.com/ipm-logical-reasoning-sample-papers.php) free downloadable PDFs
 - [Abekus Logical Reasoning](https://abekus.ai/public-skill/logical-reasoning) 3300+ free LR MCQs with explanations
+- [IPMATway LR and DI](https://ipmatway.com/learn/lrdi) 3100+ questions with solutions, plus notes (no login) and short videos
